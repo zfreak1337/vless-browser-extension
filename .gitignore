@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Xray binary and data
+bridge/xray.exe
+bridge/geoip.dat
+bridge/geosite.dat
+bridge/wintun.dll
+bridge/LICENSE*
+bridge/README.md
+
+# Sensitive config
+bridge/config.json
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.log

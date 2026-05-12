@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "VLESS Browser Proxy",
+  "version": "1.0",
+  "description": "Proxy browser traffic through a VLESS server",
+  "permissions": [
+    "proxy",
+    "storage",
+    "declarativeNetRequest",
+    "notifications"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
